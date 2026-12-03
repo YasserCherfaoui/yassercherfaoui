@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02T19:53:39.516Z",
-  "totalLines": 3379517,
+  "updatedAt": "2026-12-03T23:28:52.161Z",
+  "totalLines": 3379741,
   "repoCount": 193,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 40108166,
-      "lines": 1145948,
+      "bytes": 40109384,
+      "lines": 1145982,
       "percentage": 33.9
     },
     {
@@ -23,8 +23,8 @@
     },
     {
       "name": "Go",
-      "bytes": 16724344,
-      "lines": 477838,
+      "bytes": 16730964,
+      "lines": 478028,
       "percentage": 14.1
     },
     {
