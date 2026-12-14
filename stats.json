@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-13T11:26:39.758Z",
-  "totalLines": 3379824,
-  "repoCount": 193,
+  "updatedAt": "2026-12-14T12:11:04.239Z",
+  "totalLines": 3411165,
+  "repoCount": 201,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 40112302,
-      "lines": 1146066,
+      "bytes": 40475689,
+      "lines": 1156448,
       "percentage": 33.9
     },
     {
       "name": "JavaScript",
-      "bytes": 19025899,
-      "lines": 543597,
-      "percentage": 16.1
+      "bytes": 19028539,
+      "lines": 543673,
+      "percentage": 15.9
     },
     {
       "name": "Dart",
-      "bytes": 18114595,
-      "lines": 517560,
-      "percentage": 15.3
+      "bytes": 18194751,
+      "lines": 519850,
+      "percentage": 15.2
     },
     {
       "name": "Go",
-      "bytes": 16730964,
-      "lines": 478028,
-      "percentage": 14.1
+      "bytes": 17362451,
+      "lines": 496070,
+      "percentage": 14.5
     },
     {
       "name": "Python",
       "bytes": 13073319,
       "lines": 373523,
-      "percentage": 11.1
+      "percentage": 11
     },
     {
       "name": "HTML",
-      "bytes": 3733271,
-      "lines": 106665,
-      "percentage": 3.2
+      "bytes": 3733576,
+      "lines": 106674,
+      "percentage": 3.1
     },
     {
       "name": "CSS",
-      "bytes": 2107537,
-      "lines": 60215,
+      "bytes": 2110830,
+      "lines": 60309,
       "percentage": 1.8
     },
     {
@@ -55,7 +55,7 @@
       "name": "SCSS",
       "bytes": 887603,
       "lines": 25360,
-      "percentage": 0.8
+      "percentage": 0.7
     },
     {
       "name": "C",
@@ -65,9 +65,9 @@
     }
   ],
   "highlights": {
-    "go": "478k",
-    "typescript": "1.1M",
-    "dart": "518k",
+    "go": "496k",
+    "typescript": "1.2M",
+    "dart": "520k",
     "javascript": "544k",
     "python": "374k"
   }
