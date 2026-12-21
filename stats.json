@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T03:27:20.469Z",
-  "totalLines": 3466698,
-  "repoCount": 214,
+  "updatedAt": "2026-12-21T03:46:17.583Z",
+  "totalLines": 3473893,
+  "repoCount": 218,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 41377280,
-      "lines": 1182208,
+      "bytes": 41411496,
+      "lines": 1183186,
       "percentage": 34.1
     },
     {
@@ -23,8 +23,8 @@
     },
     {
       "name": "Go",
-      "bytes": 18064555,
-      "lines": 516130,
+      "bytes": 18067875,
+      "lines": 516225,
       "percentage": 14.9
     },
     {
@@ -35,14 +35,14 @@
     },
     {
       "name": "HTML",
-      "bytes": 3733576,
-      "lines": 106674,
+      "bytes": 3733902,
+      "lines": 106683,
       "percentage": 3.1
     },
     {
       "name": "CSS",
-      "bytes": 2111350,
-      "lines": 60324,
+      "bytes": 2119680,
+      "lines": 60562,
       "percentage": 1.7
     },
     {
@@ -52,15 +52,15 @@
       "percentage": 0.8
     },
     {
+      "name": "Rust",
+      "bytes": 942279,
+      "lines": 26922,
+      "percentage": 0.8
+    },
+    {
       "name": "SCSS",
       "bytes": 887603,
       "lines": 25360,
-      "percentage": 0.7
-    },
-    {
-      "name": "C",
-      "bytes": 867532,
-      "lines": 24787,
       "percentage": 0.7
     }
   ],

@@ -85,20 +85,20 @@
 
 <!-- START_SECTION:loc_stats -->
 ```text
-Lines of Code:    3,466,698 LOC
-Repositories:     214 (Public & Private)
-Last Updated:     2026-12-20
+Lines of Code:    3,473,893 LOC
+Repositories:     218 (Public & Private)
+Last Updated:     2026-12-21
 
-TypeScript   ███████░░░░░░░░░░░░░  34.1%  (1,182,208 lines)
+TypeScript   ███████░░░░░░░░░░░░░  34.1%  (1,183,186 lines)
 JavaScript   ███░░░░░░░░░░░░░░░░░  15.7%  (  543,679 lines)
 Dart         ███░░░░░░░░░░░░░░░░░  15.0%  (  521,301 lines)
-Go           ███░░░░░░░░░░░░░░░░░  14.9%  (  516,130 lines)
+Go           ███░░░░░░░░░░░░░░░░░  14.9%  (  516,225 lines)
 Python       ██░░░░░░░░░░░░░░░░░░  10.8%  (  373,523 lines)
-HTML         █░░░░░░░░░░░░░░░░░░░   3.1%  (  106,674 lines)
-CSS          ░░░░░░░░░░░░░░░░░░░░   1.7%  (   60,324 lines)
+HTML         █░░░░░░░░░░░░░░░░░░░   3.1%  (  106,683 lines)
+CSS          ░░░░░░░░░░░░░░░░░░░░   1.7%  (   60,562 lines)
 C++          ░░░░░░░░░░░░░░░░░░░░   0.8%  (   27,720 lines)
+Rust         ░░░░░░░░░░░░░░░░░░░░   0.8%  (   26,922 lines)
 SCSS         ░░░░░░░░░░░░░░░░░░░░   0.7%  (   25,360 lines)
-C            ░░░░░░░░░░░░░░░░░░░░   0.7%  (   24,787 lines)
 ```
 <!-- END_SECTION:loc_stats -->
 
