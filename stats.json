@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-21T03:46:17.583Z",
-  "totalLines": 3473893,
-  "repoCount": 218,
+  "updatedAt": "2026-12-22T05:20:56.936Z",
+  "totalLines": 3486344,
+  "repoCount": 219,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 41411496,
-      "lines": 1183186,
-      "percentage": 34.1
+      "bytes": 41433562,
+      "lines": 1183816,
+      "percentage": 34
     },
     {
       "name": "JavaScript",
       "bytes": 19028752,
       "lines": 543679,
-      "percentage": 15.7
+      "percentage": 15.6
     },
     {
       "name": "Dart",
@@ -25,13 +25,13 @@
       "name": "Go",
       "bytes": 18067875,
       "lines": 516225,
-      "percentage": 14.9
+      "percentage": 14.8
     },
     {
       "name": "Python",
       "bytes": 13073319,
       "lines": 373523,
-      "percentage": 10.8
+      "percentage": 10.7
     },
     {
       "name": "HTML",
@@ -41,20 +41,20 @@
     },
     {
       "name": "CSS",
-      "bytes": 2119680,
-      "lines": 60562,
+      "bytes": 2127460,
+      "lines": 60785,
       "percentage": 1.7
+    },
+    {
+      "name": "Rust",
+      "bytes": 1348224,
+      "lines": 38521,
+      "percentage": 1.1
     },
     {
       "name": "C++",
       "bytes": 970208,
       "lines": 27720,
-      "percentage": 0.8
-    },
-    {
-      "name": "Rust",
-      "bytes": 942279,
-      "lines": 26922,
       "percentage": 0.8
     },
     {

@@ -85,19 +85,19 @@
 
 <!-- START_SECTION:loc_stats -->
 ```text
-Lines of Code:    3,473,893 LOC
-Repositories:     218 (Public & Private)
-Last Updated:     2026-12-21
+Lines of Code:    3,486,344 LOC
+Repositories:     219 (Public & Private)
+Last Updated:     2026-12-22
 
-TypeScript   ███████░░░░░░░░░░░░░  34.1%  (1,183,186 lines)
-JavaScript   ███░░░░░░░░░░░░░░░░░  15.7%  (  543,679 lines)
+TypeScript   ███████░░░░░░░░░░░░░  34.0%  (1,183,816 lines)
+JavaScript   ███░░░░░░░░░░░░░░░░░  15.6%  (  543,679 lines)
 Dart         ███░░░░░░░░░░░░░░░░░  15.0%  (  521,301 lines)
-Go           ███░░░░░░░░░░░░░░░░░  14.9%  (  516,225 lines)
-Python       ██░░░░░░░░░░░░░░░░░░  10.8%  (  373,523 lines)
+Go           ███░░░░░░░░░░░░░░░░░  14.8%  (  516,225 lines)
+Python       ██░░░░░░░░░░░░░░░░░░  10.7%  (  373,523 lines)
 HTML         █░░░░░░░░░░░░░░░░░░░   3.1%  (  106,683 lines)
-CSS          ░░░░░░░░░░░░░░░░░░░░   1.7%  (   60,562 lines)
+CSS          ░░░░░░░░░░░░░░░░░░░░   1.7%  (   60,785 lines)
+Rust         ░░░░░░░░░░░░░░░░░░░░   1.1%  (   38,521 lines)
 C++          ░░░░░░░░░░░░░░░░░░░░   0.8%  (   27,720 lines)
-Rust         ░░░░░░░░░░░░░░░░░░░░   0.8%  (   26,922 lines)
 SCSS         ░░░░░░░░░░░░░░░░░░░░   0.7%  (   25,360 lines)
 ```
 <!-- END_SECTION:loc_stats -->
