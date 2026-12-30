@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T05:44:42.558Z",
-  "totalLines": 3518483,
+  "updatedAt": "2026-12-30T04:45:33.648Z",
+  "totalLines": 3519416,
   "repoCount": 220,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 41553973,
-      "lines": 1187256,
-      "percentage": 33.7
+      "bytes": 41586282,
+      "lines": 1188179,
+      "percentage": 33.8
     },
     {
       "name": "JavaScript",
       "bytes": 19028752,
       "lines": 543679,
-      "percentage": 15.5
+      "percentage": 15.4
     },
     {
       "name": "Dart",
@@ -41,8 +41,8 @@
     },
     {
       "name": "CSS",
-      "bytes": 2127869,
-      "lines": 60796,
+      "bytes": 2128215,
+      "lines": 60806,
       "percentage": 1.7
     },
     {
