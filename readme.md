@@ -85,14 +85,14 @@
 
 <!-- START_SECTION:loc_stats -->
 ```text
-Lines of Code:    3,519,416 LOC
+Lines of Code:    3,531,988 LOC
 Repositories:     220 (Public & Private)
-Last Updated:     2026-12-30
+Last Updated:     2026-12-31
 
-TypeScript   ███████░░░░░░░░░░░░░  33.8%  (1,188,179 lines)
+TypeScript   ███████░░░░░░░░░░░░░  33.8%  (1,192,179 lines)
 JavaScript   ███░░░░░░░░░░░░░░░░░  15.4%  (  543,679 lines)
+Go           ███░░░░░░░░░░░░░░░░░  14.9%  (  527,550 lines)
 Dart         ███░░░░░░░░░░░░░░░░░  14.8%  (  521,301 lines)
-Go           ███░░░░░░░░░░░░░░░░░  14.7%  (  518,904 lines)
 Python       ██░░░░░░░░░░░░░░░░░░  10.6%  (  374,301 lines)
 HTML         █░░░░░░░░░░░░░░░░░░░   3.0%  (  106,683 lines)
 CSS          ░░░░░░░░░░░░░░░░░░░░   1.7%  (   60,806 lines)
